@@ -471,6 +471,30 @@
       "description": "Create separate home screen spaces and customize your launcher with shortcuts, folders, and gestures.",
       "logo": "https://play-lh.googleusercontent.com/8339Gl9pLnBhlafZ5ed6k3MNXIkSHtG009sotEDI04azNES_uRo2MQDGbsB-GI8EE31dwzet6N5DdEkAo6jVx9I=w240-h480",
       "url": "https://play.google.com/store/apps/details?id=com.launcher.hype"
+    },
+    {
+      "name": "Unexpected Keyboard",
+      "description": "A lightweight, privacy-friendly keyboard with swipe-to-type symbols and shortcuts for programmers.",
+      "logo": "https://f-droid.org/repo/juloo.keyboard2/en-US/icon_ug0YqsQXv5P1BYhuyZ-Vi11iEw0KHxcNPykVJIHAFs8=.png",
+      "url": "https://github.com/Julow/Unexpected-Keyboard/releases"
+    },
+    {
+      "name": "ScreenStream",
+      "description": "View your Android screen in a computer’s web browser without installing extra software on the computer.",
+      "logo": "https://f-droid.org/repo/icons/info.dvkr.screenstream.45002.png",
+      "url": "https://github.com/dkrivoruchko/ScreenStream/releases"
+    },
+    {
+      "name": "Key Mapper",
+      "description": "Remap phone buttons, keyboard keys, and gamepad controls to launch apps, run shortcuts, and automate actions.",
+      "logo": "https://f-droid.org/repo/io.github.sds100.keymapper/en-US/icon_mCmax5NgCl_d3RGUbzy9is4BgNEB_8c4F3kgUy6tQp0=.png",
+      "url": "https://github.com/keymapperorg/KeyMapper/releases"
+    },
+    {
+      "name": "Bunny Media Editor",
+      "description": "Edit photos and videos on your phone with stabilization, cropping, playback speed controls, and audio muting.",
+      "logo": "https://f-droid.org/repo/eu.artectrex.bunny/en-US/icon_ATfp2F-S-1dlcw3YT49l5RfidGTl4b751cVV8fOzPpw=.png",
+      "url": "https://f-droid.org/en/packages/eu.artectrex.bunny/"
     }
   ],
   "playlists": [
