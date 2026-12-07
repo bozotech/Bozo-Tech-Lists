@@ -1,12 +1,12 @@
 {
   "profile": {
-    "name": "Bozo Tech",
-    "handle": "@bozo.tech",
+    "name": "Techy Bozo",
+    "handle": "@techybozo",
     "bio": "Direct download links to all the apps and games suggested by me...",
     "email": "androidbozooffical@gmail.com",
-    "tiktok": "https://www.tiktok.com/@bozo.tech",
+    "tiktok": "https://www.tiktok.com/@techybozo",
     "youtube": "",
-    "avatar": "",
+    "avatar": "profile.jpg",
     "banner": ""
   },
   "apps": [
@@ -525,34 +525,34 @@
     {
       "title": "Best Android Apps",
       "description": "Android app picks from my TikTok posts.",
-      "url": "https://www.tiktok.com/@bozo.tech/playlist/Best%20Android%20Apps-7677049156758424321"
+      "url": "https://www.tiktok.com/@techybozo/playlist/Best%20Android%20Apps-7677049156758424321"
     },
     {
       "title": "Buyer's guide",
       "description": "Buying tips and things to check before you choose.",
-      "url": "https://www.tiktok.com/@bozo.tech/playlist/Buyer's%20guide-7677049595746732801"
+      "url": "https://www.tiktok.com/@techybozo/playlist/Buyer's%20guide-7677049595746732801"
     },
     {
       "title": "Best Games",
       "description": "Games worth checking out.",
-      "url": "https://www.tiktok.com/@bozo.tech/playlist/Best%20Games-7680055034100468496"
+      "url": "https://www.tiktok.com/@techybozo/playlist/Best%20Games-7680055034100468496"
     },
     {
       "title": "Tutorials",
       "description": "Step-by-step tech tutorials.",
-      "url": "https://www.tiktok.com/@bozo.tech/playlist/Tutorials-7677049595746831105"
+      "url": "https://www.tiktok.com/@techybozo/playlist/Tutorials-7677049595746831105"
     },
     {
       "title": "News and Infos",
       "description": "Tech news and useful info.",
-      "url": "https://www.tiktok.com/@bozo.tech/playlist/News%20and%20Infos-7677120315390036753"
+      "url": "https://www.tiktok.com/@techybozo/playlist/News%20and%20Infos-7677120315390036753"
     }
   ],
   "guides": [
     {
       "title": "How to download from GitHub",
       "description": "Find the release, choose an APK and install it.",
-      "url": "https://www.tiktok.com/@bozo.tech/photo/7676398263221669138"
+      "url": "https://www.tiktok.com/@techybozo/photo/7676398263221669138"
     }
   ]
 }

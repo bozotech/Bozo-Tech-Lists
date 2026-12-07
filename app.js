@@ -20,11 +20,11 @@ async function loadContent(){
   const response=await fetch('./content.json',{cache:'no-cache'});if(!response.ok)throw new Error('Content unavailable');
   const data=await response.json();if(!['apps','playlists','guides'].every(k=>Array.isArray(data[k])))throw new Error('Invalid lists');
   apps=data.apps;playlists=data.playlists;guides=data.guides;
-  const p=data.profile||{};document.querySelector('.profile h1').textContent=p.name||'Bozo Tech';document.title=p.name||'Bozo Tech';document.querySelector('.profile p').textContent=p.bio||'';
+  const p=data.profile||{};document.querySelector('.profile h1').textContent=p.name||'Techy Bozo';document.title=p.name||'Techy Bozo';document.querySelector('.profile p').textContent=p.bio||'';
   document.querySelector('[title="TikTok"]').href=safeURL(p.tiktok);
   const mail=document.querySelector('[href^="mailto:"]');mail.href='mailto:'+encodeURIComponent(p.email||'');mail.title=p.email||'Email';
   const youtube=document.querySelector('[data-social="YouTube"]');youtube.onclick=()=>{if(safeURL(p.youtube)!=='#')window.open(safeURL(p.youtube),'_blank','noopener');else toast()};
-  if(p.avatar&&mediaURL(p.avatar)){const img=document.createElement('img');img.className='avatar';img.alt=(p.name||'Bozo Tech')+' profile picture';img.src=mediaURL(p.avatar);document.querySelector('.avatar').replaceWith(img)}
+  if(p.avatar&&mediaURL(p.avatar)){const img=document.createElement('img');img.className='avatar';img.alt=(p.name||'Techy Bozo')+' profile picture';img.src=mediaURL(p.avatar);document.querySelector('.avatar').replaceWith(img)}
   selectTab(location.hash.slice(1));
  }catch(error){panel.replaceChildren();const message=document.createElement('p');message.className='empty';message.textContent='Could not load the links. Please refresh and try again.';panel.append(message);console.error(error)}
 }
