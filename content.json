@@ -519,6 +519,30 @@
       "description": "Play your PC games on your phone over Wi-Fi. Your PC runs the game, and you can use a controller connected to your phone to play from the couch.",
       "logo": "https://f-droid.org/repo/com.limelight/en-US/icon_DJmnYRYXcS7g8UuiucuAUAvcERFj-WviJRJbXb1Hkmg%3D.png",
       "url": "https://f-droid.org/en/packages/com.limelight/"
+    },
+    {
+      "name": "Bluetooth Remote",
+      "description": "Turn your Android phone into a wireless mouse, keyboard or trackpad for your PC or TV. No extra software needed on the other device.",
+      "logo": "https://f-droid.org/repo/io.github.jqssun.btremote/en-US/icon_RWHWD_d2PpL4qv0M7sE1V_ZSfVd2w2EjwSwG_C2VpOI%3D.png",
+      "url": "https://f-droid.org/en/packages/io.github.jqssun.btremote/"
+    },
+    {
+      "name": "Audile",
+      "description": "An open-source alternative to Shazam that identifies songs playing around you or on your phone, even while you’re using headphones.",
+      "logo": "https://f-droid.org/repo/com.mrsep.musicrecognizer/en-US/icon_-y9-IJVSKtxBEir-3CYGSo7SDJO6OtJZQ0azOxD2iD8%3D.png",
+      "url": "https://f-droid.org/en/packages/com.mrsep.musicrecognizer/"
+    },
+    {
+      "name": "Private Lock",
+      "description": "Automatically locks your phone when it detects a sudden movement, like someone snatching it out of your hand. You can adjust the sensitivity.",
+      "logo": "https://f-droid.org/repo/com.wesaphzt.privatelock/en-US/icon_OXYL4zPM7m_x9uGup20Ho44fxLBq7Zgtm2NSSUWxt3U%3D.png",
+      "url": "https://f-droid.org/en/packages/com.wesaphzt.privatelock/"
+    },
+    {
+      "name": "Gadgetbridge",
+      "description": "Manage supported smartwatches and fitness bands from one app without having to install a separate app for each device.",
+      "logo": "https://f-droid.org/repo/nodomain.freeyourgadget.gadgetbridge/en-US/icon_X8EVBNWmEaTA1EERH5xgBoSpAan8BNTrrDa4Osj-Da8%3D.png",
+      "url": "https://f-droid.org/en/packages/nodomain.freeyourgadget.gadgetbridge/"
     }
   ],
   "playlists": [
