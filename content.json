@@ -543,6 +543,30 @@
       "description": "Manage supported smartwatches and fitness bands from one app without having to install a separate app for each device.",
       "logo": "https://f-droid.org/repo/nodomain.freeyourgadget.gadgetbridge/en-US/icon_X8EVBNWmEaTA1EERH5xgBoSpAan8BNTrrDa4Osj-Da8%3D.png",
       "url": "https://f-droid.org/en/packages/nodomain.freeyourgadget.gadgetbridge/"
+    },
+    {
+      "name": "LibreFind",
+      "description": "Find free and open-source alternatives to the apps installed on your phone and see how many you already use.",
+      "logo": "https://f-droid.org/repo/com.jksalcedo.librefind/en-US/icon_ZZHMoM14ZHD8RiNcDRKLxQ7B_Z6RS7aGW8gn6zoTYZc=.png",
+      "url": "https://f-droid.org/en/packages/com.jksalcedo.librefind/"
+    },
+    {
+      "name": "Briar",
+      "description": "Message nearby friends who use Briar over Bluetooth or Wi-Fi, even without an internet connection.",
+      "logo": "https://briarproject.org/img/briar_logo_circle.png",
+      "url": "https://f-droid.org/en/packages/org.briarproject.briar.android/"
+    },
+    {
+      "name": "FloatDeck",
+      "description": "Turn your pictures into a 3D live wallpaper that moves as you tilt your phone.",
+      "logo": "https://f-droid.org/repo/app.floatdeck/en-US/icon_87doaW_QoqKjIwofOF_wROF5tzdSxISwMmDBy7qpxA8=.png",
+      "url": "https://f-droid.org/en/packages/app.floatdeck/"
+    },
+    {
+      "name": "Neruppu",
+      "description": "Turn an old Android phone into a security monitor that detects motion, sound, vibrations and changes in light.",
+      "logo": "https://github.com/thamizh-root/neruppu/raw/main/junkyard/dev.assets/final-neruppu-logo-svgviewer-output.svg",
+      "url": "https://f-droid.org/en/packages/org.havenapp.neruppu/"
     }
   ],
   "playlists": [
