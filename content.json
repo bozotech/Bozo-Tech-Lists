@@ -597,6 +597,36 @@
       "description": "Manage multiple cloud storage accounts in one app and schedule automatic backups of folders on your phone.",
       "logo": "https://f-droid.org/repo/de.felixnuesse.extract/en-US/icon_m82Y208uOL_V_Vos8holmLDBNhgLMQFkTtgN0N3Bd3g=.png",
       "url": "https://f-droid.org/en/packages/de.felixnuesse.extract/"
+    },
+    {
+      "name": "RootlessJamesDSP",
+      "description": "Fine-tune the sound coming through your headphones with an equalizer and audio effects. It works without root after the initial setup.",
+      "logo": "https://f-droid.org/repo/me.timschneeberger.rootlessjamesdsp/en-US/icon_9-Qa3VJeySPsi6yjxTFXgnxeUZdGULSsF_gZwBdubik=.png",
+      "url": "https://f-droid.org/en/packages/me.timschneeberger.rootlessjamesdsp/"
+    },
+    {
+      "name": "phyphox",
+      "description": "Turn your phone into a pocket science lab. Pick an experiment and watch its sensors plot things like acceleration or sound as you measure them.",
+      "logo": "https://f-droid.org/repo/de.rwth_aachen.phyphox/en/icon_hvY5k90m7Ep9budZBIoMoESf1kpbW1pIhfpH0tFSPrE=.png",
+      "url": "https://f-droid.org/en/packages/de.rwth_aachen.phyphox/"
+    },
+    {
+      "name": "Sky Map",
+      "description": "Point your phone at a bright dot in the night sky to see which star or planet you’re looking at. The map moves as you turn.",
+      "logo": "https://f-droid.org/repo/com.google.android.stardroid/en-US/icon_qRyqB6kViCsSWMIhK42k_2Y0WxWCULcWkSAJu4e26_I=.png",
+      "url": "https://f-droid.org/en/packages/com.google.android.stardroid/"
+    },
+    {
+      "name": "FlashDim",
+      "description": "Adjust your flashlight brightness with a slider. Turn it down for reading in the dark or up to find your keys. Works on supported Android 13+ phones.",
+      "logo": "https://f-droid.org/repo/com.cyb3rko.flashdim/en-US/icon_bOxRRYJkVIA5i6JYAMjMoPq2SpN5BSHVO2Ope5z2E40=.png",
+      "url": "https://f-droid.org/en/packages/com.cyb3rko.flashdim/"
+    },
+    {
+      "name": "Hail",
+      "description": "Freeze apps you only use once in a while and unfreeze them when you need them again. Set up a supported permission mode first.",
+      "logo": "https://f-droid.org/repo/com.aistra.hail/en-US/icon_u7CvMjol4AxutWwPnkgLTgF6bDaYPwlp576Xa283b0M=.png",
+      "url": "https://f-droid.org/en/packages/com.aistra.hail/"
     }
   ],
   "playlists": [
